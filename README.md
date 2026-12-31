@@ -60,7 +60,7 @@ I enjoy exploring the intersection of software engineering and intelligent syste
 ### 💌 Find me around the internet
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-D8C8F5?style=flat-square&logo=linkedin&logoColor=49366B)](https://linkedin.com/in/sayali-dhawale)
-[![LeetCode](https://img.shields.io/badge/LeetCode-D8C8F5?style=flat-square&logo=leetcode&logoColor=49366B)](https://leetcode.com/u/sayalidhawale/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-D8C8F5?style=flat-square&logo=leetcode&logoColor=49366B)](https://leetcode.com/u/sayalidhawale8/)
 [![Email](https://img.shields.io/badge/Email-D8C8F5?style=flat-square&logo=gmail&logoColor=49366B)](mailto:sayalidhawale8@gmail.com)
 
 ---
